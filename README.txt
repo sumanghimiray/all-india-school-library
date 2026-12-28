@@ -20,4 +20,6 @@ The searchable catalogue currently links to the official SCERT Sikkim textbook c
 
 The site is configured for GitHub Pages at https://sumanghimiray.github.io/all-india-school-library/. In the repository settings, enable Pages from the main branch and root folder. After publication, verify the site in Google Search Console and request indexing; Google decides whether and when to index it.
 
+The site is public worldwide. GitHub Pages does not provide country-based access controls or arbitrary HTTP security headers for this setup. The pages use a restrictive browser Content Security Policy and the site has no uploads, forms, or user accounts, but no configuration can guarantee zero threats or protect visitors from linked third-party files.
+
 The policy pages describe the current static site and are not legal advice or a guarantee of compliance in every jurisdiction. Review them whenever site features, data collection, or hosting changes.
