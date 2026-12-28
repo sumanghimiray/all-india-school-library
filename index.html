@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b67">
+  <meta name="description" content="All India School Library — school learning resources for Classes 1–12.">
+  <link rel="canonical" href="https://sumanghimiray.github.io/all-india-school-library/">
+  <meta property="og:title" content="All India School Library">
+  <meta property="og:description" content="School learning resources and links to official textbook catalogues.">
+  <meta property="og:type" content="website">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+  <title>All India School Library</title>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">LEARN • EXPLORE • GROW</p>
+    <h1>All India School Library</h1>
+    <p>Learning resources for Classes 1–12, across boards and languages.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="panel">
+    <h2>Find learning resources</h2>
+    <div class="filters">
+      <label>Board<select id="board"><option value="">All boards</option><option>CBSE</option><option>CISCE / ICSE</option><option>NIOS</option><option>State Boards</option><option>Sikkim Government Schools</option><option>International Boards</option></select></label>
+      <label>Class<select id="class"><option value="">All classes</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option><option>Class 11</option><option>Class 12</option></select></label>
+      <label>Language<select id="language"><option value="">All languages</option><option>English</option><option>Hindi</option><option>Nepali</option><option>Bengali</option><option>Other languages</option></select></label>
+    </div>
+    <button id="searchBtn" type="button">Search resources</button>
+    <p id="searchMessage" class="muted" aria-live="polite">Choose filters, then search the available catalogue.</p>
+    <div id="searchResults" class="cards" aria-live="polite"></div>
+  </section>
+  <section>
+    <h2>Official learning portals</h2>
+    <div class="cards">
+      <a class="card" href="https://ncert.nic.in/" target="_blank" rel="noopener"><h3>NCERT</h3><p>Textbooks, syllabi and learning resources.</p></a>
+      <a class="card" href="https://epathshala.nic.in/" target="_blank" rel="noopener"><h3>ePathshala</h3><p>Digital textbooks and educational material.</p></a>
+      <a class="card" href="https://diksha.gov.in/" target="_blank" rel="noopener"><h3>DIKSHA</h3><p>Digital learning content and resources.</p></a>
+      <a class="card" href="https://www.cbse.gov.in/" target="_blank" rel="noopener"><h3>CBSE</h3><p>Board notices, sample papers and resources.</p></a>
+      <a class="card" href="https://cisce.org/" target="_blank" rel="noopener"><h3>CISCE</h3><p>ICSE and ISC curriculum information.</p></a>
+      <a class="card" href="https://nios.ac.in/" target="_blank" rel="noopener"><h3>NIOS</h3><p>Open schooling study material and exams.</p></a>
+      <a class="card" href="https://www.scertsikkim.ac.in/textbooks" target="_blank" rel="noopener"><h3>SCERT Sikkim Textbooks</h3><p>Official Sikkim state textbook catalogue. Check the source for books by class, subject, and medium.</p></a>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>Offline access</h2>
+    <p>After the website is hosted and opened once, its basic app shell can be cached for reopening offline. Individual books and PDFs must be downloaded from their authorised source while online. Saving to an SD card depends on your Android browser and device.</p>
+  </section>
+  <section class="panel" id="about">
+    <h2>About the library</h2>
+    <p>All India School Library is an independent directory of learning resources. It is not affiliated with or endorsed by any education board, government department, or publisher. Availability depends on the official source.</p>
+    <p><strong>Founder &amp; Developer:</strong> Suman Ghimiray</p>
+    <p><strong>Address:</strong> Bering, Pakyong, Sikkim – 737106</p>
+  </section>
+</main>
+<footer><div class="wrap"><p>Created &amp; Developed by <strong>Suman Ghimiray</strong></p><p>Bering, Pakyong, Sikkim – 737106</p><p><a href="terms.html">Terms of use</a> · <a href="privacy.html">Privacy</a></p></div></footer>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sumanghimiray.github.io/all-india-school-library/sitemap.xml
